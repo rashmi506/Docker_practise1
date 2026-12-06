@@ -5,7 +5,7 @@ Docker is containerization platform for developing, packaging, shipping and runn
 
 ## Difference between container and Virtual machines 
 
-Conatiners vs vM
+Conatiners vs Virtual machines
 
 1. Containers share the host operating system kernel, making them lighter and faster than VMs.
     VMs has itself OS and hypervisor, making them more resource-intensive.
