@@ -17,3 +17,9 @@ Conatiners vs Virtual machines
 3. Security: VMs provide a higher level of security as each VM has its own operating system
               and can be isolated from the host and other VMs.
    Containers provide less isolation, as they share the host operating system.
+
+
+ ## What is docker demon 
+ 
+ Docker demon is heart of docker , whenever you running docker cli command --> receveid by 
+ docker demon --> they created docker image and containers  --> we can push to docker registery
